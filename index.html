@@ -7,7 +7,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- font import -->
+    <!-- font import (google fonts) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oregano:ital@0;1&family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
@@ -15,6 +15,7 @@
     <link href="reset1.css" rel="stylesheet" />
     <link href="styles.css" rel="stylesheet" />
 
+    <!-- using an image i already have, too lazy to get a .ico -->
     <link rel="icon" type="image/webp" href="images/smash-logo.webp" />
 
     <style>
@@ -59,7 +60,7 @@
 
     <main>
         <section id="main-section">
-            <!-- table with schedule -->
+            <!-- table with schedule, container used for bg -->
             <div class="table-container">
                 <h2 class="table-title">Schedule</h2>
 
@@ -71,15 +72,15 @@
 
                     <tbody>
                         <tr>
-                            <th>9:10 AM</td>
+                            <th>9:10 AM</th>
                             <td>School Starts</td>
                         </tr>
                         <tr>
-                            <th>12:50 PM - 1:50 PM</td>
+                            <th>12:50 PM - 1:50 PM</th>
                             <td>Lunch</td>
                         </tr>
                         <tr>
-                            <th>3:10 PM</td>
+                            <th>3:10 PM</th>
                             <td>Tournament Starts</td>
                         </tr>
                         <tr>
@@ -93,7 +94,7 @@
                             <td>Round 3</td>
                         </tr>
                         <tr>
-                            <th>6:00 PM</td>
+                            <th>6:00 PM</th>
                             <td>Gaming Room Closes</td>
                         </tr>
                     </tbody>
@@ -117,7 +118,7 @@
         <!-- why come? section -->
         <section id="why-come">
             <h2>Why Come?</h2>
-            <!-- container with 3 cards -->
+            <!-- container with 3 cards (columns) -->
             <div class="card-container">
 
                 <div class="card">
@@ -246,7 +247,8 @@
             <h2>Tournament Format</h2>
 
             <p>The tournament will likely be a <strong>single-elimination bracket</strong>, with as many participants as possible! Later rounds might be best of 3 or 5, maybe double elimination.</p>
-          
+
+            <!-- embed from challonge -->
             <iframe src="https://challonge.com/Example/module" width="90%" height="500" frameborder="0" scrolling="auto" allowtransparency="true"></iframe>
          
             <marquee behavior="scroll" direction="right" scrollamount="10" width="100%">
@@ -276,6 +278,7 @@
             <h2>Sign Up</h2>
 
             <form action="submit_form.php" method="post">
+                <!-- two fieldsets arranged horizontally in a div -->
                 <div class="fieldset-container">
                     <fieldset>
                         <legend><u>Personal Information</u></legend>
